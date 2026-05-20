@@ -33,22 +33,22 @@ HANGMANPICS = ['''
   +---+
   |   |
   O   |
- /|\  |
+ /|\\  |
       |
       |
 =========''', '''
   +---+
   |   |
   O   |
- /|\  |
+ /|\\  |
  /    |
       |
 =========''', '''
   +---+
   |   |
   O   |
- /|\  |
- / \  |
+ /|\\  |
+ / \\  |
       |
 =========''']
 
@@ -108,6 +108,10 @@ if play == "y":
 
         # Ask player for a letter
         guess = input("\nEnter a letter: ").lower()
+        # Check if user entered exactly one character
+        if len(guess) != 1:
+            print("Please enter ONLY one character!")
+            continue
         num_of_guesses += 1
 
         # Prevent duplicate guesses
