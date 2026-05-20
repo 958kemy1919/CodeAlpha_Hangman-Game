@@ -1,56 +1,5 @@
 from random import choice
-
-# Hangman stages (drawing changes after every wrong guess)
-HANGMANPICS = ['''
-  +---+
-  |   |
-      |
-      |
-      |
-      |
-=========''', '''
-  +---+
-  |   |
-  O   |
-      |
-      |
-      |
-=========''', '''
-  +---+
-  |   |
-  O   |
-  |   |
-      |
-      |
-=========''', '''
-  +---+
-  |   |
-  O   |
- /|   |
-      |
-      |
-=========''', '''
-  +---+
-  |   |
-  O   |
- /|\\  |
-      |
-      |
-=========''', '''
-  +---+
-  |   |
-  O   |
- /|\\  |
- /    |
-      |
-=========''', '''
-  +---+
-  |   |
-  O   |
- /|\\  |
- / \\  |
-      |
-=========''']
+from hangman_logo import HANGMANPICS
 
 # List of predefined words
 words = [
